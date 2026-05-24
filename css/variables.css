@@ -1,0 +1,38 @@
+/* ==========================================
+   LYSCO DELIGHTS — Variables de marca
+   Paleta, tipografía, espaciados, breakpoints
+   ========================================== */
+
+:root {
+    /* ===== COLORES ===== */
+    --navy: #2F4156;
+    --teal: #567C8D;
+    --sky-blue: #C8D9E6;
+    --beige: #F5EFEB;
+    --white: #FFFFFF;
+    
+    /* Variaciones con transparencia */
+    --navy-soft: rgba(47, 65, 86, 0.08);
+    --navy-medium: rgba(47, 65, 86, 0.6);
+    --navy-strong: rgba(47, 65, 86, 0.85);
+    --beige-overlay: rgba(245, 239, 235, 0.85);
+    
+    /* ===== TIPOGRAFÍA ===== */
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+    
+    /* ===== LAYOUT ===== */
+    --max-width: 1280px;
+    --gutter: clamp(1.5rem, 4vw, 4rem);
+    --nav-height: 72px;
+    
+    /* ===== TRANSICIONES ===== */
+    --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* ===== RADIOS ===== */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-pill: 100px;
+}

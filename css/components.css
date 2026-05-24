@@ -1,0 +1,314 @@
+/* ==========================================
+   COMPONENTES — Botones, cards, inputs
+   ========================================== */
+
+/* ===== BOTONES ===== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: all 0.3s var(--ease-snappy);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background: var(--navy);
+    color: var(--beige);
+    padding: 1rem 2rem;
+}
+
+.btn-primary:hover {
+    background: var(--teal);
+    transform: translateY(-2px);
+}
+
+.btn-primary svg {
+    transition: transform 0.3s ease;
+}
+
+.btn-primary:hover svg {
+    transform: translateX(4px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--navy);
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--navy);
+    border-radius: 0;
+}
+
+.btn-secondary:hover {
+    color: var(--teal);
+    border-color: var(--teal);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--navy);
+    padding: 0.85rem 1.6rem;
+    border: 1px solid var(--navy);
+}
+
+.btn-outline:hover {
+    background: var(--navy);
+    color: var(--beige);
+}
+
+.btn-sm {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.82rem;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* ===== CARD DE PRODUCTO ===== */
+.product-card {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: transform 0.4s var(--ease-smooth), box-shadow 0.4s var(--ease-smooth);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px -20px rgba(47, 65, 86, 0.18);
+}
+
+.product-card-image {
+    position: relative;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    background: var(--beige);
+}
+
+.product-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s var(--ease-smooth);
+}
+
+.product-card:hover .product-card-image img {
+    transform: scale(1.04);
+}
+
+.product-card-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: var(--navy);
+    color: var(--beige);
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.7rem;
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+    z-index: 2;
+}
+
+.product-card-badge.teal {
+    background: var(--teal);
+}
+
+.product-card-body {
+    padding: 1.4rem 1.4rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.product-card-category {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 500;
+}
+
+.product-card-name {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--navy);
+    letter-spacing: -0.015em;
+}
+
+.product-card-desc {
+    font-size: 0.85rem;
+    color: var(--navy-medium);
+    line-height: 1.5;
+    margin-top: 0.2rem;
+}
+
+.product-card-footer {
+    margin-top: auto;
+    padding-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.product-card-price {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+}
+
+.product-card-price-from {
+    font-size: 0.7rem;
+    color: var(--navy-medium);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-right: 0.3rem;
+    font-family: var(--font-body);
+}
+
+.product-card-add {
+    background: var(--navy);
+    color: var(--beige);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s var(--ease-snappy);
+    flex-shrink: 0;
+}
+
+.product-card-add:hover {
+    background: var(--teal);
+    transform: scale(1.08);
+}
+
+/* ===== NOTIFICACIÓN TOAST ===== */
+.toast {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: var(--navy);
+    color: var(--beige);
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: 0 10px 40px -10px rgba(47, 65, 86, 0.4);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.9rem;
+    transform: translateY(150%);
+    transition: transform 0.4s var(--ease-smooth);
+    max-width: 320px;
+}
+
+.toast.show {
+    transform: translateY(0);
+}
+
+.toast-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--sky-blue);
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .toast {
+        bottom: 1rem;
+        right: 1rem;
+        left: 1rem;
+        max-width: none;
+    }
+}
+
+/* ===== INPUTS ===== */
+.input,
+.select,
+.textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: var(--white);
+    border: 1px solid var(--navy-soft);
+    border-radius: var(--radius-md);
+    font-size: 0.95rem;
+    color: var(--navy);
+    transition: border-color 0.3s ease;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--teal);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: var(--navy-medium);
+}
+
+.input-label {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--navy-medium);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.04em;
+    font-weight: 500;
+}
+
+.textarea {
+    resize: vertical;
+    min-height: 100px;
+    font-family: inherit;
+}
+
+/* ===== SELECTOR DE CANTIDAD ===== */
+.qty-selector {
+    display: inline-flex;
+    align-items: center;
+    background: var(--white);
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--navy-soft);
+    overflow: hidden;
+}
+
+.qty-btn {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+    color: var(--navy);
+}
+
+.qty-btn:hover {
+    background: var(--beige);
+}
+
+.qty-value {
+    min-width: 32px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--navy);
+}

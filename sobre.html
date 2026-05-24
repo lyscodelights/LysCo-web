@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre LysCo Delights — Chocolatería artesanal</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/sobre.css">
+</head>
+<body>
+    
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                Lysco<span class="nav-logo-mark">Delights</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Productos</a></li>
+                <li><a href="sobre.html">Sobre LysCo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <a href="carrito.html" class="nav-cart">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M2 2H3.5L5.5 11H13L14.5 5H4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="6" cy="13.5" r="1" fill="currentColor"/>
+                            <circle cx="12" cy="13.5" r="1" fill="currentColor"/>
+                        </svg>
+                        Carrito
+                        <span class="nav-cart-count hidden">0</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <button class="nav-mobile-toggle" id="navToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <section class="about-hero">
+        <div class="about-hero-inner">
+            <span class="eyebrow">Sobre LysCo</span>
+            <h1 class="about-hero-title">
+                La felicidad vive<br>en los <em>sabores.</em>
+            </h1>
+            <p class="about-hero-lead">
+                Cocinar es nuestro lenguaje. Una forma de crear momentos, de cuidar a otros, de transformar algo simple en algo que se recuerda.
+            </p>
+        </div>
+    </section>
+    
+    <section class="about-section">
+        <div class="about-section-inner">
+            <div class="about-image-block">
+                <img src="images/3 cajas LysCo cerradas (plano amplio).png" alt="Packaging LysCo Delights">
+            </div>
+            
+            <div class="about-content">
+                <p class="about-content-eyebrow">"Algo bien hecho, con tiempo."</p>
+                <div class="about-content-text">
+                    <p>
+                        LysCo nació de la idea simple de que cocinar es una forma de cuidar. De que un buen detalle no necesita ser grande para ser memorable, y que la felicidad muchas veces vive en los <em>sabores</em> que compartimos con otros.
+                    </p>
+                    <p>
+                        Cada bombón, cada barrita, cada caja se piensa, se prueba y se hace con tiempo. Sin producción en masa, sin atajos. Una a una, las cosas que después llegan a tus manos se hacen con el cuidado que solo lo artesanal permite.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <p class="about-content-eyebrow">"Pequeño, pero hecho con todo."</p>
+                <div class="about-content-text">
+                    <p>
+                        Esto es un proyecto chico. No tenemos local, no tenemos un equipo grande. Lo que sí tenemos es un compromiso real con cada pedido: probar las materias primas, elegir bien, prestar atención al detalle final. Pensar en quién va a recibir esa caja y qué queremos que sienta cuando la abra.
+                    </p>
+                    <p>
+                        Porque al final, no estamos vendiendo chocolate. Estamos creando <em>momentos</em>. Y esos momentos se merecen lo mejor que podamos darles.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="about-values">
+        <div class="about-values-inner">
+            <header class="about-values-header">
+                <span class="eyebrow">Lo que nos importa</span>
+                <h2 class="about-values-title">
+                    Tres cosas que <em>nunca</em> negociamos.
+                </h2>
+            </header>
+            
+            <div class="about-values-grid">
+                <div class="about-value">
+                    <span class="about-value-number">01</span>
+                    <h3 class="about-value-title">El tiempo</h3>
+                    <p class="about-value-desc">
+                        Hacer las cosas bien lleva tiempo. No apuramos los procesos, no usamos atajos. Si un bombón sale mal, vuelve a hacerse.
+                    </p>
+                </div>
+                
+                <div class="about-value">
+                    <span class="about-value-number">02</span>
+                    <h3 class="about-value-title">Los detalles</h3>
+                    <p class="about-value-desc">
+                        El packaging, la presentación, el sticker que cierra la caja. Cada elemento existe porque suma. La experiencia es tan importante como el sabor.
+                    </p>
+                </div>
+                
+                <div class="about-value">
+                    <span class="about-value-number">03</span>
+                    <h3 class="about-value-title">La verdad</h3>
+                    <p class="about-value-desc">
+                        Decimos lo que hacemos y hacemos lo que decimos. Producción a pedido, en cantidades chicas, con materia prima real.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="about-cta">
+        <div class="about-cta-inner">
+            <h2 class="about-cta-title">
+                ¿Listos para un <em>dulce</em> detalle?
+            </h2>
+            <p class="about-cta-desc">
+                Pasá por el catálogo y armá tu pedido. Te llevamos al WhatsApp para confirmar todo.
+            </p>
+            <a href="index.html" class="btn btn-primary">
+                Ver productos
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-brand-name">Lysco<span>Delights</span></div>
+                    <p>Chocolatería artesanal en Liniers, CABA. Bombones, barritas y dulces detalles hechos a mano.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="index.html#section-bombones">Bombones</a></li>
+                        <li><a href="index.html#section-barritas">Barritas</a></li>
+                        <li><a href="index.html#section-otros">Otros</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre LysCo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="carrito.html">Mi pedido</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Seguinos</h4>
+                    <ul>
+                        <li><a href="https://instagram.com/lysco_delights" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://wa.me/5491154095537" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><a href="mailto:lyscodelights@gmail.com">Mail</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span>© 2026 LysCo Delights. Todos los derechos reservados.</span>
+                <span>Liniers · CABA · Argentina</span>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/nav.js"></script>
+</body>
+</html>

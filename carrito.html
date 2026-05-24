@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi pedido — LysCo Delights</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/carrito.css">
+</head>
+<body>
+    
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                Lysco<span class="nav-logo-mark">Delights</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Productos</a></li>
+                <li><a href="sobre.html">Sobre LysCo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <a href="carrito.html" class="nav-cart">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M2 2H3.5L5.5 11H13L14.5 5H4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="6" cy="13.5" r="1" fill="currentColor"/>
+                            <circle cx="12" cy="13.5" r="1" fill="currentColor"/>
+                        </svg>
+                        Carrito
+                        <span class="nav-cart-count hidden">0</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <button class="nav-mobile-toggle" id="navToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <main class="cart-page">
+        <div class="cart-inner">
+            <header class="cart-header">
+                <span class="eyebrow">Tu pedido</span>
+                <h1 class="cart-title">Estamos a un <em>paso.</em></h1>
+                <p class="cart-subtitle">Revisá tu selección y completá los datos. Te llevamos al WhatsApp con todo armado para confirmar.</p>
+            </header>
+            
+            <div class="cart-grid">
+                <!-- LISTA DE ITEMS -->
+                <div class="cart-items" id="cartItems">
+                    <!-- Inyectado por JS -->
+                </div>
+                
+                <!-- RESUMEN Y FORMULARIO -->
+                <aside class="cart-summary" id="cartSummary">
+                    <h2 class="cart-summary-title">Tus datos</h2>
+                    
+                    <form id="cartForm">
+                        <div class="cart-form-group">
+                            <label class="input-label" for="name">Nombre y apellido</label>
+                            <input type="text" id="name" name="name" class="input" placeholder="Tu nombre" required>
+                        </div>
+                        
+                        <div class="cart-form-group">
+                            <label class="input-label" for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" class="input" placeholder="11 1234 5678">
+                        </div>
+                        
+                        <div class="cart-form-group">
+                            <label class="input-label">Modalidad de entrega</label>
+                            <div class="cart-radio-group">
+                                <label class="cart-radio">
+                                    <input type="radio" name="deliveryType" value="retiro" checked>
+                                    <span>Retiro en Liniers (sin cargo)</span>
+                                </label>
+                                <label class="cart-radio">
+                                    <input type="radio" name="deliveryType" value="entrega">
+                                    <span>Entrega a coordinar</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="cart-form-group" id="addressGroup" style="display: none;">
+                            <label class="input-label" for="address">Zona de entrega</label>
+                            <input type="text" id="address" name="address" class="input" placeholder="Tu zona o barrio">
+                        </div>
+                        
+                        <div class="cart-form-group">
+                            <label class="input-label" for="date">Fecha deseada (opcional)</label>
+                            <input type="text" id="date" name="date" class="input" placeholder="Ej: viernes 12 a la tarde">
+                        </div>
+                        
+                        <div class="cart-form-group">
+                            <label class="input-label" for="notes">Comentarios (opcional)</label>
+                            <textarea id="notes" name="notes" class="textarea" placeholder="Algo que querés que sepamos"></textarea>
+                        </div>
+                        
+                        <div class="cart-totals">
+                            <div class="cart-total-row grand">
+                                <span>Total</span>
+                                <span id="cartTotal">$0</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full cart-submit">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01a9.816 9.816 0 0 0-7.02-2.91M12.05 20.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01s-.43.06-.66.31c-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18s-.22-.16-.47-.28"/>
+                            </svg>
+                            Enviar pedido por WhatsApp
+                        </button>
+                        
+                        <p class="cart-disclaimer">
+                            Te abrimos WhatsApp con tu pedido pre-armado.<br>
+                            Confirmamos disponibilidad y te pasamos los datos para abonar.
+                        </p>
+                    </form>
+                </aside>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-brand-name">Lysco<span>Delights</span></div>
+                    <p>Chocolatería artesanal en Liniers, CABA. Bombones, barritas y dulces detalles hechos a mano.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="index.html#section-bombones">Bombones</a></li>
+                        <li><a href="index.html#section-barritas">Barritas</a></li>
+                        <li><a href="index.html#section-otros">Otros</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre LysCo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="carrito.html">Mi pedido</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Seguinos</h4>
+                    <ul>
+                        <li><a href="https://instagram.com/lysco_delights" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://wa.me/5491154095537" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><a href="mailto:lyscodelights@gmail.com">Mail</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span>© 2026 LysCo Delights. Todos los derechos reservados.</span>
+                <span>Liniers · CABA · Argentina</span>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/cart-page.js"></script>
+    <script src="js/nav.js"></script>
+</body>
+</html>

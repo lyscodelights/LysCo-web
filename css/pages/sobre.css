@@ -1,0 +1,235 @@
+/* ==========================================
+   PÁGINA SOBRE LYSCO
+   ========================================== */
+
+.about-hero {
+    padding: calc(var(--nav-height) + 5rem) var(--gutter) 4rem;
+    background: var(--beige);
+    position: relative;
+    overflow: hidden;
+}
+
+.about-hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.about-hero .eyebrow {
+    margin-bottom: 1.5rem;
+    justify-content: center;
+    display: inline-flex;
+}
+
+.about-hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.035em;
+    color: var(--navy);
+    margin-bottom: 1.5rem;
+}
+
+.about-hero-title em {
+    font-style: italic;
+    color: var(--teal);
+    font-weight: 300;
+}
+
+.about-hero-lead {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: var(--navy-medium);
+    max-width: 38rem;
+    margin: 0 auto;
+}
+
+.about-section {
+    padding: 5rem var(--gutter);
+}
+
+.about-section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-image-block {
+    margin: 0 auto 4rem;
+    max-width: 900px;
+    aspect-ratio: 16/9;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.about-image-block img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: start;
+    margin-bottom: 5rem;
+}
+
+.about-content:last-child {
+    margin-bottom: 0;
+}
+
+.about-content-eyebrow {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--teal);
+    font-weight: 300;
+    line-height: 1.3;
+}
+
+.about-content-text p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--navy);
+    margin-bottom: 1.2rem;
+}
+
+.about-content-text p:last-child {
+    margin-bottom: 0;
+}
+
+.about-content-text em {
+    font-style: italic;
+    color: var(--teal);
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+    }
+}
+
+/* ===== VALORES ===== */
+.about-values {
+    background: var(--navy);
+    color: var(--beige);
+    padding: 5rem var(--gutter);
+}
+
+.about-values-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.about-values-header {
+    margin-bottom: 3.5rem;
+    text-align: center;
+}
+
+.about-values-header .eyebrow {
+    color: var(--sky-blue);
+    margin-bottom: 1rem;
+    justify-content: center;
+    display: inline-flex;
+}
+
+.about-values-header .eyebrow::before {
+    background: var(--sky-blue);
+}
+
+.about-values-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.05;
+}
+
+.about-values-title em {
+    font-style: italic;
+    color: var(--sky-blue);
+    font-weight: 300;
+}
+
+.about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .about-values-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+.about-value {
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(245, 239, 235, 0.2);
+}
+
+.about-value-number {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--sky-blue);
+    font-weight: 300;
+    margin-bottom: 0.6rem;
+    display: block;
+}
+
+.about-value-title {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
+    letter-spacing: -0.015em;
+}
+
+.about-value-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+/* ===== CTA FINAL ===== */
+.about-cta {
+    background: var(--beige);
+    text-align: center;
+    padding: 5rem var(--gutter);
+}
+
+.about-cta-inner {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-cta-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    color: var(--navy);
+    margin-bottom: 1.2rem;
+}
+
+.about-cta-title em {
+    font-style: italic;
+    color: var(--teal);
+    font-weight: 300;
+}
+
+.about-cta-desc {
+    font-size: 1.05rem;
+    color: var(--navy-medium);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
